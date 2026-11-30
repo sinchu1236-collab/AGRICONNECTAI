@@ -8,6 +8,7 @@ import { defineConfig } from 'vite';
  * Proxies /api and /socket.io to the Python FastAPI backend on port 8000.
  */
 export default defineConfig({
+  base: '/AGRICONNECTAI/',
   plugins: [react(), tailwindcss()],
   resolve: {
     alias: {
