@@ -1,0 +1,6 @@
+{
+  "name": "AgriConnect AI",
+  "description": "Farmer-to-buyer agricultural marketplace with live stock-market-style bidding, prepaid wallet, Agmarknet ML price trends, and multilingual Gemini AI voice advisor.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

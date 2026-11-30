@@ -1,0 +1,38 @@
+crop_name,market_name,state,date,day_index,min_price,max_price,modal_price,arrivals_tonnes
+Tomato,Kolar APMC,Karnataka,2026-11-17,0,1865,2214,2050,42
+Tomato,Kolar APMC,Karnataka,2026-11-20,3,1950,2310,2145,48
+Tomato,Kolar APMC,Karnataka,2026-11-24,7,2080,2470,2290,51
+Tomato,Kolar APMC,Karnataka,2026-11-27,10,2185,2590,2400,45
+Tomato,Kolar APMC,Karnataka,2026-11-30,13,2290,2710,2510,50
+Tomato,Bengaluru KR Market,Karnataka,2026-11-17,0,2075,2460,2280,68
+Tomato,Bengaluru KR Market,Karnataka,2026-11-20,3,2190,2600,2405,72
+Tomato,Bengaluru KR Market,Karnataka,2026-11-24,7,2345,2785,2580,65
+Tomato,Bengaluru KR Market,Karnataka,2026-11-27,10,2460,2920,2705,70
+Tomato,Bengaluru KR Market,Karnataka,2026-11-30,13,2575,3055,2830,74
+Tomato,Mysuru Bandipalya,Karnataka,2026-11-17,0,1945,2310,2140,39
+Tomato,Mysuru Bandipalya,Karnataka,2026-11-24,7,2130,2525,2340,44
+Tomato,Mysuru Bandipalya,Karnataka,2026-11-30,13,2280,2705,2505,41
+Onion,Hubballi APMC,Karnataka,2026-11-17,0,2290,2720,2520,54
+Onion,Hubballi APMC,Karnataka,2026-11-24,7,2460,2920,2705,58
+Onion,Hubballi APMC,Karnataka,2026-11-30,13,2605,3090,2860,62
+Onion,Bengaluru Yeshwanthpur,Karnataka,2026-11-17,0,2510,2980,2760,80
+Onion,Bengaluru Yeshwanthpur,Karnataka,2026-11-24,7,2755,3270,3030,84
+Onion,Bengaluru Yeshwanthpur,Karnataka,2026-11-30,13,2960,3510,3250,78
+Paddy,Mandya APMC,Karnataka,2026-11-17,0,2630,3120,2890,90
+Paddy,Mandya APMC,Karnataka,2026-11-24,7,2760,3275,3030,96
+Paddy,Mandya APMC,Karnataka,2026-11-30,13,2865,3400,3150,92
+Paddy,Raichur APMC,Karnataka,2026-11-17,0,2785,3305,3060,110
+Paddy,Raichur APMC,Karnataka,2026-11-24,7,2980,3535,3275,115
+Paddy,Raichur APMC,Karnataka,2026-11-30,13,3150,3740,3460,108
+Turmeric,Chamarajanagar APMC,Karnataka,2026-11-17,0,10190,12095,11200,22
+Turmeric,Chamarajanagar APMC,Karnataka,2026-11-24,7,10800,12820,11870,25
+Turmeric,Chamarajanagar APMC,Karnataka,2026-11-30,13,11320,13430,12435,24
+Turmeric,Erode Mandi,Tamil Nadu,2026-11-17,0,11010,13070,12100,45
+Turmeric,Erode Mandi,Tamil Nadu,2026-11-24,7,11775,13975,12940,48
+Turmeric,Erode Mandi,Tamil Nadu,2026-11-30,13,12430,14750,13660,51
+Ragi,Tumakuru APMC,Karnataka,2026-11-17,0,3020,3585,3320,38
+Ragi,Tumakuru APMC,Karnataka,2026-11-24,7,3175,3770,3490,41
+Ragi,Tumakuru APMC,Karnataka,2026-11-30,13,3305,3920,3630,43
+Ragi,Bengaluru Yeshwanthpur,Karnataka,2026-11-17,0,3240,3845,3560,55
+Ragi,Bengaluru Yeshwanthpur,Karnataka,2026-11-24,7,3445,4090,3785,60
+Ragi,Bengaluru Yeshwanthpur,Karnataka,2026-11-30,13,3620,4295,3975,58
